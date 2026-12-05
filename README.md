@@ -1,6 +1,10 @@
 # SmartCar Kit
 
-![SmartCar Kit：独立编写的模块化小车开发工具箱](assets/banner.svg)
+[![打开智能车实验场](assets/banner.svg)](https://geezer565.github.io/smartcar-playground/)
+
+**[▶ 在线试驾驶](https://geezer565.github.io/smartcar-playground/)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
+
+无需安装。先点「开始行驶」，再画一道墙或换个车速，比较黄色的预定路线和绿色的行驶轨迹。网页直接运行本仓库的规划、跟踪和停车代码。
 
 <p align="center">
   <img alt="Python 3.11 及以上" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square" />
@@ -9,14 +13,15 @@
   <img alt="软件模拟阶段" src="https://img.shields.io/badge/Validation-Software_only-64748b?style=flat-square" />
 </p>
 
-<p align="center"><b>从地图到路径，从目标到运动，把小车系统拆成看得懂、换得掉、能演示的模块。</b></p>
-<p align="center"><a href="README.en.md">English</a> · <a href="#-快速开始">快速开始</a> · <a href="docs/architecture.md">结构与接口</a> · <a href="docs/hardware.md">接入自己的车</a> · <a href="docs/protocol.md">通信说明</a></p>
+<p align="center"><a href="#-快速开始">本地运行</a> · <a href="docs/architecture.md">结构与接口</a> · <a href="docs/hardware.md">接入自己的车</a> · <a href="docs/protocol.md">通信说明</a></p>
 
 SmartCar Kit 是一套面向学习、课程实验和个人原型的移动机器人软件。它把**路径规划、运动控制、任务流程、停车保护、底盘转换与通信**放在同一条可运行链路中，每部分也能单独使用。
 
 项目起点是对智能车系统分工的学习。这里的代码、示例地图、通信格式和展示素材均为本项目新写，使用 AI 辅助开发；不包含原团队仓库的源码、训练数据、模型、截图或车辆配置。具体说明见 [项目来源](ORIGIN.md)。
 
 ## 🧭 可以用它做什么
+
+如果你想研究小车如何利用图像和雷达做预测，可以另看 [ImgRadarNet](https://github.com/Geezer565/ImgRadarNet)。本工具箱和在线实验场均未使用该模型。
 
 | 你关心的问题 | 已实现的功能 | 独立模块 |
 | --- | --- | --- |

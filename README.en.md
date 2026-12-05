@@ -1,6 +1,10 @@
 # SmartCar Kit
 
-![SmartCar Kit modular robotics toolkit](assets/banner.svg)
+[![Open the driving playground](assets/banner.svg)](https://geezer565.github.io/smartcar-playground/#en)
+
+**[▶ Drive in your browser](https://geezer565.github.io/smartcar-playground/#en)** · [Playground source](https://github.com/Geezer565/smartcar-playground)
+
+Press Run, then draw a wall or change the speed. Compare the dashed plan with the green trail. The browser runs this kit’s planner, tracker and protective stops. No installation required.
 
 _From a route to a robot. An independently written, AI-assisted mobile robot toolkit._
 
