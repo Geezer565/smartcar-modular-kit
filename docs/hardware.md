@@ -71,6 +71,9 @@ see [protocol.md](protocol.md).
 
 ### Using a car with an existing ROS 2 base driver
 
+The [read-only vehicle preview](ros-preview.md) consumes odometry and scans from
+the installed drivers and prints speed and steering suggestions to the terminal.
+
 Start the installed base and lidar drivers with the drive wheels raised and motor
 power independently switchable. Inspect the running graph before choosing the
 command interface. These commands assume the common topic names below.

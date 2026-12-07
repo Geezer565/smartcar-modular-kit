@@ -8,6 +8,16 @@ permissions:
   contents: read
 
 jobs:
+  ros-preview:
+    runs-on: ubuntu-latest
+    container: ros:humble-ros-base
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exercise the read-only preview on ROS 2 Humble
+        shell: bash
+        run: |
+          source /opt/ros/humble/setup.bash
+          python3 tools/check_ros_preview.py
   check:
     strategy:
       matrix:

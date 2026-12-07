@@ -2,7 +2,9 @@
 
 [![打开智能车实验场](assets/banner.svg)](https://geezer565.github.io/smartcar-playground/)
 
-**[▶ 在线试驾驶](https://geezer565.github.io/smartcar-playground/)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
+**[▶ 在线试驾驶](https://geezer565.github.io/smartcar-playground/)**　·　**[上车看速度和转向](docs/ros-preview.md)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
+
+有 ROS 2 小车的访客可以让车停在原地，读取自己的里程计和雷达，在终端观察建议车速和前轮转角。整个过程只读传感器。[查看只读程序](smartcar_kit/ros_preview.py)
 
 无需安装。先点「开始行驶」，再画一道墙或换个车速，比较黄色的预定路线和绿色的行驶轨迹。网页直接运行本仓库的规划、跟踪和停车代码。
 
@@ -199,7 +201,7 @@ python -m pip install -e .
 
 修改分辨率会同时缩放固定示例地图的物理大小；地图结构目前写在 `demo_world()` 中。
 
-接入实体车时，需要自己提供位置来源、扫描来源和设备收发适配器。当前只提供通用底盘数学转换与示例通信格式，**没有声称已兼容某款雷达、STM32 固件或 RDK X5**。接入步骤与阿克曼转弯限制见 [硬件指南](docs/hardware.md)。
+车上已有里程计和二维雷达驱动时，可直接运行[只读示例](docs/ros-preview.md)。实际驱动电机还需要接入并验证执行端。运动限制和台架检查见[硬件指南](docs/hardware.md)。
 
 ## 🧪 怎么确认程序能用
 
