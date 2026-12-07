@@ -8,7 +8,7 @@
 
 [![浏览器运行录像，点击进入可编辑地图的实验场](https://raw.githubusercontent.com/Geezer565/smartcar-playground/main/drive.gif)](https://geezer565.github.io/smartcar-playground/)
 
-黄色虚线表示规划路径，绿色实线表示模拟行驶轨迹。单步执行间隔为 0.05 秒。
+橙色虚线表示规划路径，黑色实线表示模拟行驶轨迹。单步执行间隔为 0.05 秒。
 
 <p align="center">
   <img alt="Python 3.11 及以上" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square" />
