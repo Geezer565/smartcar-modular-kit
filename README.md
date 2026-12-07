@@ -2,15 +2,13 @@
 
 [![打开智能车实验场](assets/banner.svg)](https://geezer565.github.io/smartcar-playground/)
 
-**[▶ 在线试驾驶](https://geezer565.github.io/smartcar-playground/)**　·　**[上车看速度和转向](docs/ros-preview.md)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
+**[在线驾驶模拟](https://geezer565.github.io/smartcar-playground/)**　·　**[ROS 2 实车只读预览](docs/ros-preview.md)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
 
-有 ROS 2 小车的访客可以让车停在原地，读取自己的里程计和雷达，在终端观察建议车速和前轮转角。整个过程只读传感器。[查看只读程序](smartcar_kit/ros_preview.py)
-
-无需安装。先点「开始行驶」，再画一道墙或换个车速，比较黄色的预定路线和绿色的行驶轨迹。网页直接运行本仓库的规划、跟踪和停车代码。
+在线模拟支持地图编辑、路径规划和轨迹跟踪。实车预览从里程计和二维雷达读取数据，在终端显示建议车速和前轮转角。[预览程序](smartcar_kit/ros_preview.py)
 
 [![浏览器运行录像，点击进入可编辑地图的实验场](https://raw.githubusercontent.com/Geezer565/smartcar-playground/main/drive.gif)](https://geezer565.github.io/smartcar-playground/)
 
-在第一个弯道点「暂停」，再点「单步」。每次前进 0.05 秒，可以同时看到前方测距、下一目标和程序给出的转弯指令。
+黄色虚线表示规划路径，绿色实线表示模拟行驶轨迹。单步执行间隔为 0.05 秒。
 
 <p align="center">
   <img alt="Python 3.11 及以上" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square" />
