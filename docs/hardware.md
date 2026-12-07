@@ -69,6 +69,35 @@ see [protocol.md](protocol.md).
 
 ## 🧪 Practical bring-up order
 
+### Using a car with an existing ROS 2 base driver
+
+Start the installed base and lidar drivers with the drive wheels raised and motor
+power independently switchable. Inspect the running graph before choosing the
+command interface. These commands assume the common topic names below.
+
+```bash
+ros2 node list
+ros2 topic list -t
+ros2 topic info -v /cmd_vel
+ros2 topic echo /odom --once
+ros2 topic echo /scan --once --qos-reliability best_effort --field header
+```
+
+Read the driver's documentation or source to confirm whether its input expects
+yaw rate or front-wheel steering angle. A Twist-to-Ackermann converter already
+in the graph can handle that conversion. The existing base driver owns its serial
+port. Match scan QoS and transform the sensor origin, axes and acquisition
+time before passing measurements to the core. Align the path origin with odometry.
+
+For the first integration, record odometry and scans and run the adapter offline.
+Then publish its output on a preview topic with no actuator subscribers. Measure
+wheelbase, steering limits, footprint and stopping distance before routing bounded
+commands to the base. Verify the firmware's command timeout independently on the
+bench, including loss of upper-computer power. A stop sent during orderly
+shutdown tests a different failure mode.
+
+### Bench and floor checks
+
 1. With wheels lifted, verify command units, wheel directions and steering sign.
 2. Verify the lower controller's timeout without relying on the upper program.
 3. Check emergency stop, lost link, malformed frames and restart behavior.

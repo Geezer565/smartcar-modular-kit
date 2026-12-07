@@ -6,6 +6,10 @@
 
 Press Run, then draw a wall or change the speed. Compare the dashed plan with the green trail. The browser runs this kit’s planner, tracker and protective stops. No installation required.
 
+[![Recorded browser simulation with lidar returns and tracking target](https://raw.githubusercontent.com/Geezer565/smartcar-playground/main/drive.gif)](https://geezer565.github.io/smartcar-playground/#en)
+
+Pause on a bend and press Step to advance the controller by 50 ms. Blue dots mark simulated lidar returns. The white ring marks the current tracking target.
+
 _From a route to a robot. An independently written, AI-assisted mobile robot toolkit._
 
 [中文说明](README.md) · [Architecture](docs/architecture.md) · [Protocol](docs/protocol.md) · [Origin](ORIGIN.md)
