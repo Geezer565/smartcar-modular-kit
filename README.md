@@ -2,13 +2,13 @@
 
 [![打开智能车实验场](assets/banner.svg)](https://geezer565.github.io/smartcar-playground/)
 
-**[在线驾驶模拟](https://geezer565.github.io/smartcar-playground/)**　·　**[ROS 2 实车只读预览](docs/ros-preview.md)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
+**[三维仿真与调参](https://geezer565.github.io/smartcar-playground/)**　·　**[ROS 2 实车只读预览](docs/ros-preview.md)**　·　[实验场源码](https://github.com/Geezer565/smartcar-playground)　·　[English](README.en.md)
 
-在线模拟支持地图编辑、路径规划和轨迹跟踪。实车预览从里程计和二维雷达读取数据，在终端显示建议车速和前轮转角。[预览程序](smartcar_kit/ros_preview.py)
+在线实验场支持切换全景、跟车和车载视角，在同一场地对比指令延迟、转向和路面附着对行驶偏差的影响。实车预览读取里程计和二维雷达，在终端显示建议车速与转角。[预览程序](smartcar_kit/ros_preview.py)
 
 [![浏览器运行录像，点击进入可编辑地图的实验场](https://raw.githubusercontent.com/Geezer565/smartcar-playground/main/drive.gif)](https://geezer565.github.io/smartcar-playground/)
 
-橙色虚线表示规划路径，黑色实线表示模拟行驶轨迹。单步执行间隔为 0.05 秒。
+橙色虚线表示规划路径，黑色实线表示模拟行驶轨迹。网页默认启用平地车辆模型，关闭「模拟底盘响应」可复现下方本地示例的理想运动。[对照实验与参数说明](https://github.com/Geezer565/smartcar-playground#复现实验--指令延迟)
 
 <p align="center">
   <img alt="Python 3.11 及以上" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square" />

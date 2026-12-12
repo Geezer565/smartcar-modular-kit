@@ -6,7 +6,7 @@
 
 **[Read-only ROS 2 vehicle preview](docs/ros-preview.md)** · [Source](smartcar_kit/ros_preview.py). From the repository root in a sourced Humble environment, run `python3 -m smartcar_kit.ros_preview --wheelbase 0.25` with your measured wheelbase in metres. The terminal shows suggested speed and steering from live odometry and lidar. The node has no actuator publisher.
 
-Press Run, then draw a wall or change the speed. Compare the dashed plan with the solid black trail. The browser runs this kit’s planner, tracker and protective stops. No installation required.
+The [3D playground](https://geezer565.github.io/smartcar-playground/#en) runs this kit’s planner, tracker and protective stops. Pin a completed run, change the command delay, and compare both trajectories on the same course. Disable **Vehicle response** to reproduce the ideal motion model used in the local demo.
 
 [![Recorded browser simulation with lidar returns and tracking target](https://raw.githubusercontent.com/Geezer565/smartcar-playground/main/drive.gif)](https://geezer565.github.io/smartcar-playground/#en)
 
